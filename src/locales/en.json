@@ -1,0 +1,306 @@
+{
+   "footer": {
+      "quick_links": "Quick Links",
+      "home": "Home",
+      "about_us": "About Us",
+      "our_services": "Our Services",
+      "projects": "Projects",
+      "contact_us": "Contact Us",
+      "contact": "Contact",
+      "address": "Al Tablagha Street 2 - Musaffah - MW-5 - Abu Dhabi - United Arab Emirates",
+      "phone": "(02) 878 4423",
+      "email": "Info@aljurfcontracting.com",
+      "copyright": "© 2025 JRC Aljurf Road Contracting L.L.C. All rights reserved."
+   },
+   "header": {
+      "phone": "(02) 878 4423",
+      "email": "Info@aljurfcontracting.com",
+      "toggle_menu": "Toggle navigation menu",
+      "nav": {
+         "home": "Home",
+         "about": "About Us",
+         "services": "Our Services",
+         "projects": "Projects",
+         "contact": "Contact Us"
+      }
+   },
+   "about": {
+      "hero_title": "About Us",
+      "who_we_are": {
+         "title": "WHO WE ARE",
+         "image_alt": "Heavy machinery and construction equipment at work",
+         "paragraph_1": "Al Jurf Road Contracting LLC is a leading infrastructure and road construction company in the UAE, with over a decade of proven excellence in the contracting industry. We collaborate with a diverse range of clients across the UAE, including government entities, semi-government organizations, real estate developers, industrial companies, and leading contractors.",
+         "paragraph_2": "Specialized in road works, earthworks, backfilling, and drainage systems, we deliver high-quality and innovative projects across various sectors including infrastructure, industrial zones, residential developments, and site enhancement.",
+         "paragraph_3": "Through our commitment to quality, safety, and timely delivery, we have built strong relationships and earned the trust of our clients in the road and infrastructure sector. With a strong track record of successful projects, we maintain a solid reputation built on quality, precision, and timely delivery."
+      }
+   },
+   "contact": {
+      "hero_title": "Contact Us",
+      "page_title": "Contact Us",
+      "intro": "We would love to hear from you. Whether you have a project inquiry or simply want to learn more about our services, our team is ready to assist you.",
+      "form": {
+         "title": "Get In Touch",
+         "name_label": "Your Name",
+         "email_label": "Email Address",
+         "phone_label": "Phone Number (Optional)",
+         "message_label": "Your Message / Inquiry",
+         "send_button": "Send Message",
+         "sending": "Sending...",
+         "success_title": "Message Sent Successfully!",
+         "success_text": "Thank you for contacting us. We will get back to you as soon as possible.",
+         "error_title": "Failed to Send",
+         "error_default": "Something went wrong. Please try again later."
+      }
+   },
+   "services": {
+      "hero_title": "Our Services",
+      "page_title": "Our Services",
+      "intro": "Al Jurf Road Contracting L.L.C provides a comprehensive range of road construction and infrastructure services across the UAE. With a highly skilled workforce and advanced equipment, we deliver reliable, safe, and high-quality solutions tailored to our clients' needs."
+   },
+   "projects": {
+      "hero_title": "Our Projects",
+      "section_title": "OUR LATEST PROJECTS",
+      "section_subtitle": "Recently completed road & infrastructure projects across the UAE",
+      "list": {
+         "1": {
+            "title": "DESIGN AND BUILD OF DETAINEES BUILDING, Abu Dhabi UAE",
+            "company": "Trojan General Contracting"
+         },
+         "2": {
+            "title": "Al Reem Hills Project",
+            "company": "Trojan General Contracting"
+         },
+         "3": {
+            "title": "Nad Al Shiba",
+            "company": "PIONEER OF THE MIDDLE EAST BRIDGES AND TUNNELS MAINTENANCE L.L.C."
+         },
+         "4": {
+            "title": "J-003 (P-669 Protection of Upper Slope of Upper Shabiyat & Shabiyat Byda Al Marfa)",
+            "company": "PIONEER OF THE MIDDLE EAST BRIDGES AND TUNNELS MAINTENANCE L.L.C."
+         },
+         "5": {
+            "title": "J-005 – HUDAYRIYAT – PDA – INFRASTRUCTURE WORKS",
+            "company": "PIONEER OF THE MIDDLE EAST BRIDGES AND TUNNELS MAINTENANCE L.L.C."
+         },
+         "6": {
+            "title": "Kizad",
+            "company": "Power International Ferro Alloys"
+         },
+         "7": {
+            "title": "Habshan",
+            "company": "Global Emirates Services"
+         },
+         "8": {
+            "title": "Noya - Yas",
+            "company": "Fibrex"
+         },
+         "9": {
+            "title": "ICAD3 - Road Works",
+            "company": "PATH WAY ROAD CONTRACTING"
+         },
+         "10": {
+            "title": "Refurbishment Of Muhammad Bin Zayed Stadium - Al Jazeera",
+            "company": "Italian Commercial Project LLC"
+         },
+         "11": {
+            "title": "Internal Road In Al Rahmaniyah",
+            "company": "Dar Alwd Construction LLC"
+         },
+         "12": {
+            "title": "KIZAD",
+            "company": "THE ALUMINA INDUSTRIAL COMPANY LLC"
+         }
+      }
+   },
+   "home": {
+      "about": {
+         "title": "AL JURF CONTRACTING",
+         "paragraph_1": "al jurf road contracting LLc is a leading infrastructure and road construction company in the uae, with over a decade of proven excellence in the contracting industry.",
+         "paragraph_2": "specialized in road works, earthworks, backfilling, and drainage systems, we deliver high-quality and innovative projects across various sectors including infrastructure, industrial zones, residential developments, and site enhancement.",
+         "paragraph_3": "with a strong track record of successful projects, we maintain a solid reputation built on quality, precision, and timely delivery.",
+         "read_more": "Read More"
+      },
+      "hero": {
+         "title_line1": "AL JURF ROAD",
+         "title_line2": "CONTRACTING",
+         "subtitle": "EXCELLENCE IN ROAD & INFRASTRUCTURE CONSTRUCTION",
+         "description": "welcome to al jurf road contracting l.l.c, one of the leading companies in the uae specializing in road construction and infrastructure development."
+      },
+      "projects": {
+         "section_title": "OUR LATEST PROJECTS",
+         "subtitle": "Recently completed road & infrastructure projects across the UAE",
+         "prev": "Previous projects",
+         "next": "Next projects",
+         "go_to_slide": "Go to slide {{number}}"
+      },
+      "clients": {
+         "section_title": "OUR CLIENTS",
+         "description": "Trusted by leading government entities, developers, contractors, and industrial companies across the UAE.",
+         "prev": "Previous",
+         "next": "Next"
+      },
+      "iso": {
+         "section_title": "ISO CERTIFICATES",
+         "paragraph_1": "Al Jurf Road Contracting LLC is proud to hold internationally recognized certifications that reflect our unwavering commitment to quality, safety, environmental responsibility, and operational excellence.",
+         "paragraph_2": "These certifications are a testament to our rigorous standards and continuous improvement in delivering world-class infrastructure and road construction projects across the UAE.",
+         "list": {
+            "1": {
+               "title": "ISO 9001:2015",
+               "subtitle": "QUALITY MANAGEMENT SYSTEM"
+            },
+            "2": {
+               "title": "ISO 14001:2015",
+               "subtitle": "ENVIRONMENTAL MANAGEMENT"
+            },
+            "3": {
+               "title": "ISO 45001:2018",
+               "subtitle": "OCCUPATIONAL HEALTH & SAFETY"
+            },
+            "4": {
+               "title": "ADQCC & OSHAD",
+               "subtitle": "ABU DHABI CERTIFICATIONS"
+            }
+         }
+      }
+   },
+   "expertise": {
+      "section_title": "OUR EXPERTISE",
+      "intro": "al jurf road contracting excels in several key construction fields:",
+      "list": {
+         "item1": "projects",
+         "item2": "mechanized & earthworks",
+         "item3": "infrastructure & utilities projects",
+         "item4": "residential & commercial projects",
+         "item5": "drainage & sewerage networks",
+         "item6": "industrial & free zone/port projects"
+      },
+      "mission": {
+         "title": "MISSION",
+         "text": "delivering exceptional road and infrastructure solutions with a focus on quality, safety, and efficiency. providing reliable services using modern techniques and a highly skilled workforce.",
+         "image_alt": "Construction equipment on road"
+      },
+      "vision": {
+         "title": "VISION",
+         "text": "to be one of the uae's leading road and infrastructure contractors known for innovation, engineering excellence, and commitment to safety.\n\nto ensure that every project we undertake contributes to the future of the uae.",
+         "image_alt": "Construction site"
+      }
+   },
+   "sister_companies": {
+      "section_title": "OUR SISTER COMPANIES",
+      "description": "Since Al Jurf Road Contracting operates independently, we collaborate with various contractors, suppliers, and service providers across the UAE.",
+      "list": {
+         "1": "Al Jurf Development\n& Investment LLC",
+         "2": "Al Jurf Transport\n& Heavy Equipment",
+         "3": "Al Jurf General\nMaintenance",
+         "4": "Al Jurf Building\nMaterials Trading"
+      }
+   },
+   "gallery": {
+      "section_title": "PROJECT GALLERY",
+      "subtitle": "A glimpse into our completed infrastructure & road projects",
+      "prev": "Previous images",
+      "next": "Next images",
+      "close": "Close gallery",
+      "go_to_slide": "Go to slide {{number}}",
+      "counter": "{{current}} / {{total}}",
+      "images": {
+         "1": "Asphalt paving works on main road - Abu Dhabi",
+         "2": "Heavy earthmoving and grading operations",
+         "3": "Installation of stormwater drainage system",
+         "4": "Road base preparation and compaction",
+         "5": "Construction of reinforced concrete culverts",
+         "6": "Excavation and backfilling for utility lines",
+         "7": "Installation of precast concrete barriers",
+         "8": "Road marking and signage installation",
+         "9": "Construction of pedestrian walkways",
+         "10": "Night-time asphalt laying operations",
+         "11": "Soil stabilization and subgrade preparation",
+         "12": "Construction of roundabouts and intersections",
+         "13": "Installation of underground electrical ducts",
+         "14": "Bridge approach embankment construction",
+         "15": "Final surface dressing and sealing",
+         "16": "Heavy machinery fleet in operation",
+         "17": "Quality control and material testing",
+         "18": "Safety measures and traffic management",
+         "19": "Completion of multi-lane highway section",
+         "20": "Landscaping and roadside beautification",
+         "21": "Installation of street lighting poles",
+         "22": "Construction of service roads",
+         "23": "Waterproofing and protection layers",
+         "24": "Construction site overview - aerial view",
+         "25": "Team coordination and project supervision",
+         "26": "Final handover and client acceptance",
+         "27": "Road widening and expansion project",
+         "28": "Installation of traffic signals",
+         "29": "Construction of retaining walls",
+         "30": "Completed infrastructure project - final view"
+      }
+   },
+   "stats": {
+      "title": "AL JURF ROAD CONTRACTING EXPERIENCE",
+      "projects_completed": "Projects Completed",
+      "clients": "Our Clients",
+      "branches": "Branches",
+      "years_experience": "Years Experience"
+   },
+   "whatwedo": {
+      "main_title": "WHAT WE DO",
+      "intro": "at al jurf road contracting l.l.c, we provide comprehensive infrastructure and construction services designed to support the uae's growing development needs. our work combines technical expertise, modern equipment, and a strong commitment to quality, ensuring every project is delivered with precision and reliability.",
+      "services": {
+         "1": {
+            "title": "ROAD CONSTRUCTION & ASPHALT PAVING",
+            "description": "from highways to internal roads, we construct durable and high-performance road networks using advanced paving techniques and strict quality control."
+         },
+         "2": {
+            "title": "EARTHWORKS & SITE DEVELOPMENT",
+            "description": "we handle all types of earthworks—including excavation, grading, leveling, and compaction—preparing any site for safe and efficient construction."
+         },
+         "3": {
+            "title": "BACKFILLING & SOIL IMPROVEMENT",
+            "description": "our engineered backfilling solutions ensure stability, strength, and long-term performance for infrastructure and building foundations."
+         },
+         "4": {
+            "title": "DRAINAGE & UTILITIES INSTALLATION",
+            "description": "we design and install complete stormwater and drainage systems, along with subsurface networks and utilities with precision and compliance with uae standards."
+         },
+         "5": {
+            "title": "HEAVY EQUIPMENT RENTAL & OPERATIONS",
+            "description": "our fleet of modern heavy machinery, operated by skilled professionals, supports efficient project execution across all sectors."
+         },
+         "6": {
+            "title": "MATERIAL SUPPLY & LOGISTICS",
+            "description": "we supply high-quality construction materials and provide integrated logistics solutions—ensuring everything arrives smoothly and on schedule."
+         }
+      }
+   },
+   "offer": {
+      "main_title": "WHAT WE OFFER",
+      "intro": "Al Jurf Road Contracting L.L.C provides a comprehensive range of road construction and infrastructure services across the UAE. With a highly skilled workforce and advanced equipment, we deliver reliable, safe, and high-quality solutions tailored to our clients' needs.",
+      "services": {
+         "1": {
+            "title": "ROAD CONSTRUCTION & ASPHALT WORKS",
+            "description": "we specialize in constructing high-performance roads and highways using advanced asphalt paving techniques and full pavement solutions."
+         },
+         "2": {
+            "title": "EXCAVATION & EARTHWORKS",
+            "description": "complete excavation and earthmoving operations including grading, leveling, trenching, soil compaction, subgrade and subbase preparation."
+         },
+         "3": {
+            "title": "INFRASTRUCTURE & UTILITIES",
+            "description": "we deliver integrated infrastructure works such as underground utilities, drainage systems, sewer networks, manholes, and related civil works."
+         },
+         "4": {
+            "title": "CURBSTONE & PAVEMENT WORKS",
+            "description": "installation of curbstones, interlocks, concrete pavers, tactile paving, and finishing details that ensure aesthetics and durability."
+         },
+         "5": {
+            "title": "HARDSCAPE & SOFTSCAPE WORKS",
+            "description": "providing landscaping services including hardscape installations, plant supply, irrigation, and green space preparation for residential and commercial sites."
+         },
+         "6": {
+            "title": "SITE DEVELOPMENT & PREPARATION",
+            "description": "full-site preparation services including leveling, compaction, soil improvement, and enabling works for new developments."
+         }
+      }
+   }
+}
